@@ -7,11 +7,13 @@ tags:
   - データ分析
   - t検定
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-23T18:22:30+09:00'
+id: 7bc4f886397b9a639625
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 Rの`t.test()`は、一般的なt検定をひとつの関数で実行できますが、出力が短いために読み違えやすい関数でもあります。このメモでは一つの比較を実行し、出力を一行ずつ読んでいきます。組み込みデータの`iris`を使うので、各ブロックをそのままRの新しいセッションに貼り付けて試せます。
