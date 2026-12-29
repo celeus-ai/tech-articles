@@ -7,11 +7,13 @@ tags:
   - 統計
   - データ分析
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-29T20:31:47+09:00'
+id: 5d894b19ac7e4e6e7ec6
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 ここではRの`aov()`で一元配置分散分析を行い、`summary(fit)`で表示される表を一行ずつ読みます。組み込みデータの`PlantGrowth`を使います。新しいRセッションで、上から順にコードを実行してください。
