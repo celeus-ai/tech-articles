@@ -6,11 +6,13 @@ tags:
   - 統計
   - データ分析
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-30T20:31:57+09:00'
+id: ddea0498de599af28390
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 `chisq.test()`の出力は短く、p値が小さいことはすぐに分かります。一方で、表のどこがずれているのかは表示されません。ここでは組み込みデータの`HairEyeColor`を使い、出力の各行を読んだあと、期待度数と標準化残差でセルごとに確かめます。新しいRのセッションで、そのまま実行できます。
