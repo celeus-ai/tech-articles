@@ -6,11 +6,13 @@ tags:
   - 統計
   - データ分析
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-31T20:32:33+09:00'
+id: ddb601b2116cb287ecd5
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 2×2表のオッズ比は「たすき掛け」で計算できます。ところが、同じ表を`fisher.test()`に渡すと、少し違うオッズ比が表示されます。計算ミスではなく、推定の方法が違うためです。架空の小さな表で、両方の値を並べて確かめます。
