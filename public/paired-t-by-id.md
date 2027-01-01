@@ -4,11 +4,13 @@ tags:
   - R
   - 統計学
 private: false
-updated_at: ""
-id: null
+updated_at: '2027-01-01T20:32:57+09:00'
+id: 7f07e894f379f3678268
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 対応のあるt検定で、二つの列をそのまま渡してよいのは、同じ行が同じ対象を表すときです。Rの組み込みデータ sleep には、10人について二つの条件で測った睡眠時間の増加量が入っています。元の表では一人分の記録が二行に分かれているので、まず ID を使って横持ちにします。
